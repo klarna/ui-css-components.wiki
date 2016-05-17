@@ -41,3 +41,4 @@
   - [ ] `color` of `.cui__paragraph--legal` with opacity
   - [ ] `color` of `.cui__text-label` with opacity
   - [ ] `color` of `.cui__amount-text`
+  - [ ] `color` of `.cui__tooltip.border`
