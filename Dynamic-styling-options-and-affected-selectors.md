@@ -29,7 +29,7 @@
   - [ ] `color` of `:not(.is-disabled) .cui__field__input`
   - [ ] `color` of `:not(.is-disabled):not(.is-error):not(.is-warning) .cui__input__label` with opacity
   - [ ] `color` of `:not(.is-disabled) .cui__input__input`
-  - [ ] `color` of `.cui__preview__title`
+  - [ ] `color` of `.cui__preview__title`
   - [ ] `color` of `.cui__preview__content`
   - [ ] `color` of `.cui__selector--direct__label`
   - [ ] `color` of `.cui__selector--direct__description`
