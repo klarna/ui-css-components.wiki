@@ -47,3 +47,17 @@
   - [ ] `color` of `.cui__title--secondary:not(.blue):not(.white)`
   - [ ] `color` of `.cui__subtitle:not(.blue):not(.white)`
   - [ ] `color` of `.cui__text-label` with opacity
+
+- [ ] `color_link` affects:
+  - [ ] `color` of `.cui__preview__footer__link`
+  - [ ] `text-underline` of `.cui__preview__footer__link:hover`
+  - [ ] `text-underline` of `.cui__preview__footer__link:focus`
+  - [ ] `text-underline` of `.cui__preview__footer__link:active`
+  - [ ] `color` of `.cui__selector--direct__value`
+  - [ ] `text-underline` of `.cui__selector--direct__value:hover`
+  - [ ] `text-underline` of `.cui__selector--direct__value:focus`
+  - [ ] `text-underline` of `.cui__selector--direct__value:active`
+  - [ ] `color` of `.cui__link:not(.black):not(.white)`
+  - [ ] `text-decoration` of `.cui__link:not(.black):not(.white):hover`
+  - [ ] `text-decoration` of `.cui__link:not(.black):not(.white):focus`
+  - [ ] `text-decoration` of `.cui__link:not(.black):not(.white):active`
