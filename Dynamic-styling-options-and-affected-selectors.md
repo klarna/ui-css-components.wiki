@@ -39,6 +39,11 @@
   - [ ] `color` of `.cui__paragraph--primary:not(.blue):not(.white)`
   - [ ] `color` of `.cui__paragraph--secondary` with opacity
   - [ ] `color` of `.cui__paragraph--legal` with opacity
-  - [ ] `color` of `.cui__text-label` with opacity
   - [ ] `color` of `.cui__amount-text`
   - [ ] `color` of `.cui__tooltip.border`
+
+- [ ] `color_header` affects:
+  - [ ] `color` of `.cui__title--primary:not(.blue):not(.white)`
+  - [ ] `color` of `.cui__title--secondary:not(.blue):not(.white)`
+  - [ ] `color` of `.cui__subtitle:not(.blue):not(.white)`
+  - [ ] `color` of `.cui__text-label` with opacity
