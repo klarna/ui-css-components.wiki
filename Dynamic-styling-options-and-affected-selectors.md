@@ -6,16 +6,16 @@
 
 - [x] `color_button_text` affects: 
   - [x] `color` of `.cui__button--primary`
-  - [x] `color` of `.cui__button--secondary:hover`
+  - [x] `color` of `.cui__button--secondary:hover` (through `.cui__button__label--alt`)
   - [x] `color` of `.cui__promo-label`
 
 - [ ] `color_checkbox` affects:
-  - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:before`
+  - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:before` (through `.cui__dropdown--radio__option__bullet`)
   - [ ] `background-color` and `border-color` of `.cui__switch.is-checked:not(.is-disabled):before`
   - [ ] `background-color` and `border-color` of `*:not(.is-disabled) .cui__switch-multiple__option.is-checked:before`
 
 - [ ] `color_checkbox_checkmark` affects:
-  - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:after`
+  - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:after` (through `.cui__dropdown--radio__option__bullet__checkmark`)
   - [ ] `background-color` and `border-color` of `.cui__switch.is-checked:not(.is-disabled):after`
   - [ ] `background-color` and `border-color` of `*:not(.is-disabled) .cui__switch-multiple__option.is-after`
 
@@ -107,4 +107,6 @@
   - [ ] `border-radius` of `.cui__switch--multiple`
   - [ ] `border-radius` of `.cui__tooltip`
 
-**Note**: The `.cui__segmentedcontrol` is not supported in the dynamic styling.
+**Notes**: 
+- The `.cui__segmentedcontrol` is not supported in the dynamic styling.
+- "through" means that a stand-in elements was added to be the target of the inline styles since pseudo elements and pseudo classes cannot be overridden with inline styles. The stand-in elements are empty divs with a class that are only used when the `.dynamic-styling` class is available.
