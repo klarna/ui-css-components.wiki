@@ -10,12 +10,12 @@
   - [x] `color` of `.cui__promo-label`
 
 - [ ] `color_checkbox` affects:
-  - [ ] `background-color` and `border-color` of `.cui__dropdown--radio__option:before`
+  - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:before`
   - [ ] `background-color` and `border-color` of `.cui__switch.is-checked:not(.is-disabled):before`
   - [ ] `background-color` and `border-color` of `*:not(.is-disabled) .cui__switch-multiple__option.is-checked:before`
 
 - [ ] `color_checkbox_checkmark` affects:
-  - [ ] `background-color` and `border-color` of `.cui__dropdown--radio__option:after`
+  - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:after`
   - [ ] `background-color` and `border-color` of `.cui__switch.is-checked:not(.is-disabled):after`
   - [ ] `background-color` and `border-color` of `*:not(.is-disabled) .cui__switch-multiple__option.is-after`
 
