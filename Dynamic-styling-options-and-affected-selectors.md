@@ -97,4 +97,15 @@
   - [ ] `border-color` of `.cui__selector--direct__item:hover` (if possible)
   - [ ] `border-color` of `.cui__switch--multiple:not(.is-disabled):not(.borderless):hover`
 
+- [ ] `radius_border` affects:
+  - [ ] `border-radius` of `.cui__button--primary`
+  - [ ] `border-radius` of `.cui__button--secondary`
+  - [ ] `border-radius` of `.cui__dropdown--native`
+  - [ ] `border-radius` of `.cui__dropdown--radio`
+  - [ ] `border-radius` of `.cui__field`
+  - [ ] `border-radius` of `.cui__field--icon`
+  - [ ] `border-radius` of `.cui__preview`
+  - [ ] `border-radius` of `.cui__switch--multiple`
+  - [ ] `border-radius` of `.cui__tooltip`
+
 **Note**: The `.cui__segmentedcontrol` is not supported in the dynamic styling.
