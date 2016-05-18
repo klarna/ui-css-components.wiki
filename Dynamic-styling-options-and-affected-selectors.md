@@ -1,13 +1,13 @@
 - [ ] `color_button` affects: 
   - [x] `background-color` and `border-color` of `.cui__button--primary`
   - [x] `background-color` and `border-color` of `.cui__button--secondary`
-  - [ ] `background-color` of `.cui__promo-label`
+  - [x] `background-color` of `.cui__promo-label`
   - [ ] `fill` and/or `stroke` of _to be defined_ Selector SVG illustration
 
 - [x] `color_button_text` affects: 
   - [x] `color` of `.cui__button--primary`
   - [x] `color` of `.cui__button--secondary:hover`
-  - [ ] `color` of `.cui__promo-label`
+  - [x] `color` of `.cui__promo-label`
 
 - [ ] `color_checkbox` affects:
   - [ ] `background-color` and `border-color` of `.cui__dropdown--radio__option:before`
