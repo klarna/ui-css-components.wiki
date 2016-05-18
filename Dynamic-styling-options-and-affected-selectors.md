@@ -1,7 +1,6 @@
 - [ ] `color_button` affects: 
   - [x] `background-color` and `border-color` of `.cui__button--primary`
   - [x] `background-color` and `border-color` of `.cui__button--secondary`
-  - [ ] `background-color` and `border-color` of `.cui__segmentedcontrol__input[checked] + .cui__segmentedcontrol__button`
   - [ ] `background-color` of `.cui__promo-label`
   - [ ] `fill` and/or `stroke` of _to be defined selector SVG illustration_
 
