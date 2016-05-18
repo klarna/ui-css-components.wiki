@@ -2,7 +2,7 @@
   - [x] `background-color` and `border-color` of `.cui__button--primary`
   - [x] `background-color` and `border-color` of `.cui__button--secondary`
   - [ ] `background-color` of `.cui__promo-label`
-  - [ ] `fill` and/or `stroke` of _to be defined selector SVG illustration_
+  - [ ] `fill` and/or `stroke` of _to be defined_ Selector SVG illustration
 
 - [x] `color_button_text` affects: 
   - [x] `color` of `.cui__button--primary`
