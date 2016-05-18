@@ -74,4 +74,17 @@
   - [ ] `border-color` of `.cui__switch--multiple:not(.is-disabled):not(.borderless)`
   - [ ] `border-color` of `.cui__tooltip.border`
 
+- [ ] `color_border_selected` affects:
+  - [ ] `border-color` of `.cui__dropdown--native:not(.is-error):not(.is-warning):hover`
+  - [ ] `border-color` of `.cui__dropdown--native:not(.is-error):not(.is-warning).is-focused`
+  - [ ] `box-shadow` of `.cui__dropdown--native.is-focused:not(.is-error):not(.is-warning)`
+  - [ ] `border-color` of `.cui__dropdown--radio:not(.borderless):hover`
+  - [ ] `border-color` of `.cui__field:not(.is-error):not(.is-warning):hover`
+  - [ ] `border-color` of `.cui__field:not(.is-error):not(.is-warning).is-focused`
+  - [ ] `box-shadow` of `.cui__field.is-focused:not(.is-error):not(.is-warning)`
+  - [ ] `fill` of `.cui__field:not(.is-error):not(.is-warning):hover .cui__field--icon__icon__fill` (if possible)
+  - [ ] `fill` of `.cui__field.is-focused:not(.is-error):not(.is-warning) .cui__field--icon__icon__fill`
+  - [ ] `stroke` of `.cui__field:not(.is-error):not(.is-warning):hover .cui__field--icon__icon__stroke` (if possible)
+  - [ ] `stroke` of `.cui__field.is-focused:not(.is-error):not(.is-warning) .cui__field--icon__icon__stroke`
+
 **Note**: The `.cui__segmentedcontrol` is not supported in the dynamic styling.
