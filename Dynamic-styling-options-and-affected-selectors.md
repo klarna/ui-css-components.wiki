@@ -37,9 +37,9 @@
   - [ ] `color` of `.cui__switch:not(.is-error):not(.is-disabled)`
   - [ ] `color` of `:not(.is-disabled) .cui__switch--multiple__option__heading`
   - [ ] `color` of `:not(.is-disabled) .cui__switch--multiple__option__description`
-  - [ ] `color` of `.cui__paragraph--primary:not(.blue):not(.white)`
-  - [ ] `color` of `.cui__paragraph--secondary` with opacity
-  - [ ] `color` of `.cui__paragraph--legal` with opacity
+  - [x] `color` of `.cui__paragraph--primary:not(.blue):not(.white)`
+  - [x] `color` of `.cui__paragraph--secondary` with opacity
+  - [x] `color` of `.cui__paragraph--legal` with opacity
   - [ ] `color` of `.cui__amount-text`
   - [ ] `color` of `.cui__tooltip.border`
 
