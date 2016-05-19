@@ -31,8 +31,8 @@
   - [ ] `color` of `:not(.is-disabled) .cui__input__input`
   - [x] `color` of `.cui__preview__title`
   - [x] `color` of `.cui__preview__content`
-  - [ ] `color` of `.cui__selector--direct__label`
-  - [ ] `color` of `.cui__selector--direct__description`
+  - [x] `color` of `.cui__selector--direct__label`
+  - [x] `color` of `.cui__selector--direct__description`
   - [ ] `color` of `.cui__switch:not(.is-error):not(.is-disabled)`
   - [ ] `color` of `:not(.is-disabled) .cui__switch--multiple__option__heading`
   - [ ] `color` of `:not(.is-disabled) .cui__switch--multiple__option__description`
