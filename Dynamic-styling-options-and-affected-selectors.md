@@ -1,12 +1,12 @@
 - [x] `color_button` affects: 
   - [x] `background-color` and `border-color` of `.cui__button--primary`
   - [x] `background-color` and `border-color` of `.cui__button--secondary`
-  - [x] `background-color` of `.cui__promo-label`
+  - [ ] `background-color` of `.cui__promo-label`
 
 - [x] `color_button_text` affects: 
   - [x] `color` of `.cui__button--primary`
   - [x] `color` of `.cui__button--secondary:hover` (through `.cui__button__label--alt`)
-  - [x] `color` of `.cui__promo-label`
+  - [ ] `color` of `.cui__promo-label`
 
 - [x] `color_checkbox` affects:
   - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:before` (through `.cui__dropdown--radio__option__bullet`)
