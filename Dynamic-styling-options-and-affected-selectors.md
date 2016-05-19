@@ -43,7 +43,6 @@
   - [ ] `color` of `.cui__title--primary:not(.blue):not(.white)`
   - [ ] `color` of `.cui__title--secondary:not(.blue):not(.white)`
   - [ ] `color` of `.cui__subtitle:not(.blue):not(.white)`
-  - [ ] `color` of `.cui__text-label` with opacity
 
 - [ ] `color_link` affects:
   - [ ] `color` of `.cui__preview__footer__link`
@@ -107,10 +106,11 @@
   - [ ] `border-radius` of `.cui__switch--multiple`
   - [ ] `border-radius` of `.cui__tooltip`
 
-- `color_text_secondary` affects:
+- [ ] `color_text_secondary` affects:
   - [ ] `color` of `.cui__selector--direct__description`
   - [ ] `color` of `.cui__paragraph--secondary`
   - [ ] `color` of `.cui__paragraph--legal`
+  - [ ] `color` of `.cui__text-label`
 
 **Notes**: 
 - The `.cui__segmentedcontrol` is not supported in the dynamic styling.
