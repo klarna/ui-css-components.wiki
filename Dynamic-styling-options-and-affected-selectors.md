@@ -1,4 +1,4 @@
-- [ ] `color_button` affects: 
+- [x] `color_button` affects: 
   - [x] `background-color` and `border-color` of `.cui__button--primary`
   - [x] `background-color` and `border-color` of `.cui__button--secondary`
   - [x] `background-color` of `.cui__promo-label`
