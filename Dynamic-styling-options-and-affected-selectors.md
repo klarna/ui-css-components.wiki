@@ -2,7 +2,6 @@
   - [x] `background-color` and `border-color` of `.cui__button--primary`
   - [x] `background-color` and `border-color` of `.cui__button--secondary`
   - [x] `background-color` of `.cui__promo-label`
-  - [ ] `fill` and/or `stroke` of _to be defined_ Selector SVG illustration
 
 - [x] `color_button_text` affects: 
   - [x] `color` of `.cui__button--primary`
@@ -63,7 +62,7 @@
   - [ ] `text-decoration` of `.cui__link:not(.black):not(.white):focus`
   - [ ] `text-decoration` of `.cui__link:not(.black):not(.white):active`
 
-- [ ] `color_border` affects:
+- [ ] `color_details` affects:
   - [ ] `border-color` of `.cui__dropdown--native:not(.is-disabled):not(.is-error):not(.is-warning)`
   - [ ] `border-color` of `.cui__dropdown--radio:not(.is-disabled)`
   - [ ] `border-color` of `.cui__field:not(.is-disabled):not(.is-error):not(.is-warning)`
@@ -76,7 +75,7 @@
   - [ ] `border-color` of `.cui__tooltip.border`
   - [ ] `border-color` of `.cui__selector--direct__item`
 
-- [ ] `color_border_selected` affects:
+- [ ] `color_details_highlighted` affects:
   - [ ] `border-color` of `.cui__dropdown--native:not(.is-error):not(.is-warning):hover`
   - [ ] `border-color` of `.cui__dropdown--native:not(.is-error):not(.is-warning).is-focused`
   - [ ] `box-shadow` of `.cui__dropdown--native.is-focused:not(.is-error):not(.is-warning)`
@@ -97,6 +96,8 @@
   - [ ] `border-color` of `.cui__preview:hover` (if possible)
   - [ ] `border-color` of `.cui__selector--direct__item:hover` (if possible)
   - [ ] `border-color` of `.cui__switch--multiple:not(.is-disabled):not(.borderless):hover`
+  - [ ] `fill` and/or `stroke` of `.cui__selector--radio__checkmart` (to be built in CSS Components)
+  - [ ] `fill` and/or `stroke` of `.cui__checklist__checkmark`
 
 - [ ] `radius_border` affects:
   - [ ] `border-radius` of `.cui__button--primary`
