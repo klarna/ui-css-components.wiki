@@ -33,7 +33,7 @@
   - [x] `color` of `.cui__preview__content`
   - [x] `color` of `.cui__selector--direct__label`
   - [x] `color` of `.cui__selector--direct__description`
-  - [ ] `color` of `.cui__switch:not(.is-error):not(.is-disabled)`
+  - [x] `color` of `.cui__switch:not(.is-error):not(.is-disabled)`
   - [ ] `color` of `:not(.is-disabled) .cui__switch--multiple__option__heading`
   - [ ] `color` of `:not(.is-disabled) .cui__switch--multiple__option__description`
   - [x] `color` of `.cui__paragraph--primary:not(.blue):not(.white)`
