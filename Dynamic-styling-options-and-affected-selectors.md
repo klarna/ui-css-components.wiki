@@ -57,7 +57,7 @@
   - [ ] `text-decoration` of `.cui__link:not(.black):not(.white):focus`
   - [ ] `text-decoration` of `.cui__link:not(.black):not(.white):active`
 
-- [ ] `color_details` affects:
+- [ ] `color_border` affects:
   - [ ] `border-color` of `.cui__dropdown--native:not(.is-disabled):not(.is-error):not(.is-warning)`
   - [ ] `border-color` of `.cui__dropdown--radio:not(.is-disabled)`
   - [ ] `border-color` of `.cui__field:not(.is-disabled):not(.is-error):not(.is-warning)`
@@ -70,7 +70,7 @@
   - [ ] `border-color` of `.cui__tooltip.border`
   - [ ] `border-color` of `.cui__selector--direct__item`
 
-- [ ] `color_details_highlighted` affects:
+- [ ] `color_border_selected` affects:
   - [ ] `border-color` of `.cui__dropdown--native:not(.is-error):not(.is-warning):hover`
   - [ ] `border-color` of `.cui__dropdown--native:not(.is-error):not(.is-warning).is-focused`
   - [ ] `box-shadow` of `.cui__dropdown--native.is-focused:not(.is-error):not(.is-warning)`
@@ -90,9 +90,7 @@
   - [ ] `stroke` of `.cui__input.is-focused:not(.is-error):not(.is-warning) .cui__input--icon__icon__stroke`
   - [ ] `border-color` of `.cui__preview:hover` (if possible)
   - [ ] `border-color` of `.cui__selector--direct__item:hover` (if possible)
-  - [ ] `border-color` of `.cui__switch--multiple:not(.is-disabled):not(.borderless):hover`
-  - [ ] `fill` and/or `stroke` of `.cui__selector--radio__checkmart` (to be built in CSS Components)
-  - [ ] `fill` and/or `stroke` of `.cui__checklist__checkmark`
+  - [ ] `border-color` of `.cui__switch--multiple:not(.is-disabled):not(.borderless):hover` (if possible)
 
 - [ ] `radius_border` affects:
   - [ ] `border-radius` of `.cui__button--primary`
@@ -104,6 +102,11 @@
   - [ ] `border-radius` of `.cui__preview`
   - [ ] `border-radius` of `.cui__switch--multiple`
   - [ ] `border-radius` of `.cui__tooltip`
+
+- [ ] `color_details` affects:
+  - [ ] `fill` and/or `stroke` of `.cui__selector--radio__checkmart` (to be built in CSS Components)
+  - [ ] `fill` and/or `stroke` of `.cui__checklist__checkmark`
+
 
 - [ ] `color_text_secondary` affects:
   - [ ] `color` of `.cui__selector--direct__description`
