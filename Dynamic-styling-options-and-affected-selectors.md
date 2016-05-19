@@ -9,15 +9,17 @@
   - [x] `color` of `.cui__button--secondary:hover` (through `.cui__button__label--alt`)
   - [x] `color` of `.cui__promo-label`
 
-- [ ] `color_checkbox` affects:
+- [x] `color_checkbox` affects:
   - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:before` (through `.cui__dropdown--radio__option__bullet`)
-  - [ ] `background-color` and `border-color` of `.cui__switch.is-checked:not(.is-disabled):before`
-  - [ ] `background-color` and `border-color` of `*:not(.is-disabled) .cui__switch-multiple__option.is-checked:before`
+  - [x] `background-color` and `border-color` of `.cui__switch.is-checked:not(.is-disabled):before` (through `.cui__switch__bullet`)
+  - [x] `background-color` and `border-color` of `*:not(.is-disabled) .cui__switch-multiple__option.is-selected:before` (through `.cui__switch__bullet`)
 
-- [ ] `color_checkbox_checkmark` affects:
+- [x] `color_checkbox_checkmark` affects:
   - [x] `background-color` and `border-color` of `.cui__dropdown--radio:not(.is-disabled) .cui__dropdown--radio__option:after` (through `.cui__dropdown--radio__option__bullet__checkmark`)
-  - [ ] `background-color` and `border-color` of `.cui__switch.is-checked:not(.is-disabled):after`
-  - [ ] `background-color` and `border-color` of `*:not(.is-disabled) .cui__switch-multiple__option.is-after`
+  - [x] `background-color` and `border-color` of `.cui__switch.is-checked:not(.is-disabled):after`  (through `.cui__switch__bullet__checkmark`)
+  - [x] `fill` of `*:not(.is-disabled) .cui__switch.is-checked:after`  (through `.cui__switch__bullet__checkmark`)
+  - [x] `background-color` and `border-color` of `*:not(.is-disabled) .cui__switch-multiple__option.is-selected:after`  (through `.cui__switch__bullet__checkmark`)
+  - [x] `fill` of `*:not(.is-disabled) .cui__switch-multiple__option.is-selected:after`  (through `.cui__switch__bullet__checkmark`)
 
 - [ ] `color_text`affects:
   - [ ] `color` of `:not(.is-disabled) .cui__dropdown--native__label`
