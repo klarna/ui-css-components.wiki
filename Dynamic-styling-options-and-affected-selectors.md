@@ -32,13 +32,10 @@
   - [x] `color` of `.cui__preview__title`
   - [x] `color` of `.cui__preview__content`
   - [x] `color` of `.cui__selector--direct__label`
-  - [x] `color` of `.cui__selector--direct__description`
   - [x] `color` of `.cui__switch:not(.is-error):not(.is-disabled)`
   - [ ] `color` of `:not(.is-disabled) .cui__switch--multiple__option__heading`
   - [ ] `color` of `:not(.is-disabled) .cui__switch--multiple__option__description`
   - [x] `color` of `.cui__paragraph--primary:not(.blue):not(.white)`
-  - [x] `color` of `.cui__paragraph--secondary` with opacity
-  - [x] `color` of `.cui__paragraph--legal` with opacity
   - [ ] `color` of `.cui__amount-text`
   - [ ] `color` of `.cui__tooltip.border`
 
@@ -109,6 +106,11 @@
   - [ ] `border-radius` of `.cui__preview`
   - [ ] `border-radius` of `.cui__switch--multiple`
   - [ ] `border-radius` of `.cui__tooltip`
+
+- `color_text_secondary` affects:
+  - [ ] `color` of `.cui__selector--direct__description`
+  - [ ] `color` of `.cui__paragraph--secondary`
+  - [ ] `color` of `.cui__paragraph--legal`
 
 **Notes**: 
 - The `.cui__segmentedcontrol` is not supported in the dynamic styling.
