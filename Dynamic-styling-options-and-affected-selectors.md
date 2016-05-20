@@ -44,10 +44,10 @@
   - [ ] `color` of `.cui__subtitle:not(.blue):not(.white)`
 
 - [ ] `color_link` affects:
-  - [ ] `color` of `.cui__preview__footer__link`
-  - [ ] `text-underline` of `.cui__preview__footer__link:hover`
-  - [ ] `text-underline` of `.cui__preview__footer__link:focus`
-  - [ ] `text-underline` of `.cui__preview__footer__link:active`
+  - [x] `color` of `.cui__preview__footer__link`
+  - [x] `text-underline` of `.cui__preview__footer__link:hover`
+  - [x] `text-underline` of `.cui__preview__footer__link:focus`
+  - [x] `text-underline` of `.cui__preview__footer__link:active`
   - [ ] `color` of `.cui__selector--direct__value`
   - [ ] `text-underline` of `.cui__selector--direct__value:hover`
   - [ ] `text-underline` of `.cui__selector--direct__value:focus`
@@ -88,7 +88,7 @@
   - [ ] `fill` of `.cui__input.is-focused:not(.is-error):not(.is-warning) .cui__input--icon__icon__fill`
   - [ ] `stroke` of `.cui__input:not(.is-error):not(.is-warning):hover .cui__input--icon__icon__stroke` (if possible)
   - [ ] `stroke` of `.cui__input.is-focused:not(.is-error):not(.is-warning) .cui__input--icon__icon__stroke`
-  - [ ] `border-color` of `.cui__preview:hover` (if possible)
+  - [x] `border-color` of `.cui__preview:hover` through `.cui__preview__border--selected` in combination with `.cui__preview__border`
   - [ ] `border-color` of `.cui__selector--direct__item:hover` (if possible)
   - [ ] `border-color` of `.cui__switch--multiple:not(.is-disabled):not(.borderless):hover` (if possible)
 
